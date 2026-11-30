@@ -1,0 +1,2 @@
+Temporary notes for the Git local-management experiment.
+
