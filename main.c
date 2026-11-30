@@ -2,7 +2,7 @@
 
 #include "score.h"
 
-#define REPORT_TITLE "Student Score Report"
+#define REPORT_TITLE "Owner Score Report"
 
 int main(void) {
     const int scores[] = {78, 92, 85, 46, 90};
